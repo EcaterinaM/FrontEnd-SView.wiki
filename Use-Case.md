@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/EcaterinaM/FrontEnd-SView/master/Documentation%20Front-End(Administrator%20View)/Use_Case_FrontView_Administratie.png)
