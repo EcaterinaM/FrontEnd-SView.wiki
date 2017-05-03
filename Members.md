@@ -6,3 +6,6 @@
 # 2. The requirements sheet
  * Covatariu Simina
  * Andrian Diana  
+# 3. Navbar - Footer - Homepage - Transport Page
+ * Manolache Ecaterina
+ * Hardon Elena
