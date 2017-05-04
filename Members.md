@@ -9,3 +9,6 @@
 # 3. Navbar - Footer - Homepage - Transport Page
  * Manolache Ecaterina
  * Hardon Elena
+# 4. Other documents pages
+ * Lungu Ana - document - request school situation
+ * Chibici Bianca - document - request to interrupt studies
