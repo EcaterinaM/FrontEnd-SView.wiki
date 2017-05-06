@@ -10,5 +10,5 @@
  * Manolache Ecaterina
  * Hardon Elena
 # 4. Other documents pages
- * Lungu Ana - document - request school situation
- * Chibici Bianca - document - request to interrupt studies
+ * Lungu Ana 
+ * Chibici Bianca 
