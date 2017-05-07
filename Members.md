@@ -12,3 +12,6 @@
 # 4. Other documents pages
  * Lungu Ana 
  * Chibici Bianca 
+
+# 5. Added Disconnect button, Improved footer&navbar
+ * Andreea Pantiruc  
