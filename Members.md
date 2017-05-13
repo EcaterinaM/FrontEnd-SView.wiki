@@ -9,9 +9,34 @@
 # 3. Navbar - Footer - Homepage - Transport Page
  * Manolache Ecaterina
  * Hardon Elena
-# 4. Other documents pages
+ * Ciofu Vlad
+
+# 4. Other documents pages(make tables and buttons)
  * Lungu Ana 
  * Chibici Bianca 
 
 # 5. Added Disconnect button, Improved footer&navbar
  * Andreea Pantiruc  
+
+# 6. Login Form(first version)
+ * Elena Hardon
+
+# 6. 'Cerere Transport','Cerere inscriere licenta' - improved pdf view of the file + popup
+ * Manolache Ecaterina
+
+# 7.Improved 2 pages ( 'Cerere intrerupere Studii','Cerere Diploma')
+ * Octavian Bejan
+
+# 8. Improved page : 'Cerere Retragere'
+ * Chibici Bianca
+ * Lungu Ana
+# 9. Improved page : 'Cerere Situatie Scolara'
+ * Covatariu Simina
+ * Andrian Diana
+
+
+
+
+
+
+
