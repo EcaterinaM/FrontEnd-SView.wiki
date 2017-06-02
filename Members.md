@@ -33,6 +33,22 @@
 # 9. Improved page : 'Cerere Situatie Scolara'
  * Covatariu Simina
  * Andrian Diana
+# 10. Pagina Login
+ * Chibici Bianca
+ * Lungu Ana
+ * Dasculu Ana ( Student View) - pair programming
+# 11. Integrare frontend - backend - notification
+ * Manolache Ecaterina
+# 12. Testare
+ * Mitu Ionut
+ * Covatariu Simina
+ * Pantiruc Andreea
+ * Andrian Diana
+
+
+
+
+
 
 
 
